@@ -1,0 +1,1 @@
+We use a carrier image from the assets directory. The encryption key is embedded into this image using LSB steganography, and the resulting stego image is stored along with encrypted data. This process ensures that the key remains hidden within the image, making it difficult for unauthorized parties to access.
