@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Project Generated Directories
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Benchmark generated files
+output/benchmark/
+*.bin

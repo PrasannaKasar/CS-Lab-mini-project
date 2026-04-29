@@ -1,0 +1,10 @@
+PATIENT: Charlie
+DATE: 2026-04-30
+TEST: Complete Blood Count (CBC)
+
+Haemoglobin   : 14.2 g/dL  (Normal)
+WBC Count     : 7,400 /uL  (Normal)
+Platelet Count: 210,000 /uL (Normal)
+
+Remarks: No abnormalities detected.
+Signed: Dr. Alice
